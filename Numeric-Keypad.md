@@ -1,4 +1,4 @@
-### Outlook
+### Phone's Outlook
 
 ![outlook](images/shf31_detail_00.jpg)
 
@@ -8,7 +8,7 @@
 ![RED](images/img_keybacklight_red.png)
 ![WHITE](images/img_keybacklight_white.png)
 
-### Key Code Mapping
+### Key Code Map
 
 * ![CONTACTS](images/img_key_menu.png) -- KEYCODE_MENU
 * ![CAMERA](images/img_key_F2.png) -- KEYCODE_SOFT_F2
