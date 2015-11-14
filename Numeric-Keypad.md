@@ -1,6 +1,6 @@
 ### Outlook
 
-![outlook](images/shf31_detail_00.jp)
+![outlook](images/shf31_detail_00.jpg)
 
 ### Numeric Keypad Layout
 
