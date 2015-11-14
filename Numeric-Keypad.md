@@ -1,9 +1,9 @@
-
+ ![CONTACTS](images/img_key_menu.png) 
 <table>
   <tr>
     <th colspan=3>Key Code</th>
   </tr><tr>
-    <td>![CONTACTS key](images/img_key_menu.png)</td>
+    <td> ![CONTACTS](images/img_key_menu.png) </td>
     <td>CONTACTS key</td>
     <td>KEYCODE_MENU</td>
   </tr><tr>
