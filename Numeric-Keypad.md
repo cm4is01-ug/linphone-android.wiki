@@ -1,4 +1,7 @@
- ![CONTACTS](images/img_key_menu.png) 
+# Key Code Mapping
+
+* ![CONTACTS](images/img_key_menu.png) -- KEYCODE_MENU
+
 <table>
   <tr>
     <th colspan=3>Key Code</th>
