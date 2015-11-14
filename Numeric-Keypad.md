@@ -21,7 +21,9 @@
 * ![CENTER](images/img_key_center.png) -- KEYCODE_DPAD_CENTER
 * ![CALL](images/img_key_call.png) -- KEYCODE_CALL
 * ![CLEAR](images/img_key_back.png) -- KEYCODE_BACK
-* ![CALLEND](images/img_key_home.png) -- KEYCODE_HOME (Key events can't be caught.)
+* ![ENDCALL](images/img_key_home.png) -- (Not delivered to application.)
 * ![0](images/img_key_0.png) ... ![9](images/img_key_9.png) -- KEYCODE_0, ... KEYCODE_9
 * ![STAR](images/img_key_star.png) -- KEYCODE_STAR
 * ![POUND](images/img_key_pound.png) -- KEYCODE_POUND
+* ![TASK](images/img_key_task.png) -- (Not delivered to application.)
+* ![TETHER](images/img_key_F12.png) -- KEYCODE_SOFT_F12
