@@ -27,3 +27,6 @@
 * ![POUND](images/img_key_pound.png) -- KEYCODE_POUND
 * ![TASK](images/img_key_task.png) -- (Not delivered to application.)
 * ![TETHER](images/img_key_F12.png) -- KEYCODE_SOFT_F12
+* VUP -- KEYCODE_VOLUME_UP
+* VDOWN -- KEYCODE_VOLUME_DOWN
+* MANNOR/CAMERA -- KEYCODE_CAMERA
