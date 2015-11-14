@@ -2,8 +2,8 @@
 
 * ![CONTACTS](images/img_key_menu.png) -- KEYCODE_MENU
 * ![CAMERA](images/img_key_F2.png) -- KEYCODE_SOFT_F2
-* ![MAIL](images/img/key_F3.png) -- KEYCODE_SOFT_F3
-* ![BROWSER](images/img/key_F4.png) -- KEYCODE_SOFT_F4
+* ![MAIL](images/img_key_F3.png) -- KEYCODE_SOFT_F3
+* ![BROWSER](images/img_key_F4.png) -- KEYCODE_SOFT_F4
 * ![UP](images/img_key_up.png) -- KEYCODE_DPAD_UP
 * ![DOWN](images/img_key_down) -- KEYCODE_DPAD_DOWN
 * ![LEFT](images/img_key_left.png) -- KEYCODE_DPAD_LEFT
