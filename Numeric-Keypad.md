@@ -1,3 +1,13 @@
+### Outlook
+
+![outlook](images/shf31_detail_00.jp)
+
+### Numeric Keypad Layout
+
+![BLACK](images/img_keybacklight_black.png)
+![RED](images/img_keybacklight_red.png)
+![WHITE](images/img_keybacklight_white.png)
+
 ### Key Code Mapping
 
 * ![CONTACTS](images/img_key_menu.png) -- KEYCODE_MENU
